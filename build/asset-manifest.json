@@ -1,0 +1,39 @@
+{
+  "files": {
+    "main.css": "/static/css/main.464a99ed.css",
+    "main.js": "/static/js/main.85e71189.js",
+    "static/js/102.ad7dde21.chunk.js": "/static/js/102.ad7dde21.chunk.js",
+    "static/media/diwali.jpg": "/static/media/diwali.61438d00f98bd63fa25c.jpg",
+    "static/media/bakery.jpg": "/static/media/bakery.1d396e061df1786b91d7.jpg",
+    "static/media/wifi.jpg": "/static/media/wifi.1a1c95027aa12443480d.jpg",
+    "static/media/custom-coffee.jpg": "/static/media/custom-coffee.c6d8517c7d72874620e4.jpg",
+    "static/media/coffee-bg.jpg": "/static/media/coffee-bg.7ce59f0043ef826f35aa.jpg",
+    "static/media/takeaway.jpg": "/static/media/takeaway.01ae52e174f7a81dee69.jpg",
+    "static/media/artist3.jpg": "/static/media/artist3.a691d5865643ad2ff987.jpg",
+    "static/media/dine-in.jpg": "/static/media/dine-in.122636b2caa88b99123a.jpg",
+    "static/media/espresso.jpg": "/static/media/espresso.31b051082dc1ea6943e9.jpg",
+    "static/media/live-music.jpg": "/static/media/live-music.c150e8dab0353e115e85.jpg",
+    "static/media/logo.png": "/static/media/logo.d21f3f40955ee8cbac81.png",
+    "static/media/online-ordering.jpg": "/static/media/online-ordering.aba9886cdcb584dc92e8.jpg",
+    "static/media/cappuccino.jpg": "/static/media/cappuccino.fb19b2d805881a812439.jpg",
+    "static/media/tea-cup.jpg": "/static/media/tea-cup.2d769d48b582dba029ff.jpg",
+    "static/media/artist1.jpg": "/static/media/artist1.3461d5dee07d8694d5de.jpg",
+    "static/media/seasonal.jpg": "/static/media/seasonal.37fda98ee6de0d9e8274.jpg",
+    "static/media/artist2.jpg": "/static/media/artist2.8ecf595a7d92bd7d2f3c.jpg",
+    "static/media/christmas.jpg": "/static/media/christmas.bdbf159e5667a6f8b072.jpg",
+    "static/media/latte.jpg": "/static/media/latte.6dfd20e8116408b7c617.jpg",
+    "static/media/gift-cards.jpg": "/static/media/gift-cards.d2bd94692d8c78f57918.jpg",
+    "static/media/cold-coffee.jpg": "/static/media/cold-coffee.c971d448a8c8b582fc96.jpg",
+    "static/media/chocolate.jpg": "/static/media/chocolate.c104c9dcd884df057458.jpg",
+    "static/media/loyalty.jpg": "/static/media/loyalty.f5b849bc3bf28b8a2676.jpg",
+    "static/media/masala-chai.jpg": "/static/media/masala-chai.880d1d37365b4f58c020.jpg",
+    "static/media/americano.jpg": "/static/media/americano.569741d4bc341d4d2e08.jpg",
+    "index.html": "/index.html",
+    "main.464a99ed.css.map": "/static/css/main.464a99ed.css.map",
+    "main.85e71189.js.map": "/static/js/main.85e71189.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.464a99ed.css",
+    "static/js/main.85e71189.js"
+  ]
+}
